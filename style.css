@@ -1,0 +1,327 @@
+/* Importando fuente pesada y moderna para dar el estilo bloque 2026 */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800;900&display=swap');
+
+:root {
+    /* Paleta de colores oficial extraída de tu imagen */
+    --fifa-blue: #2336FF;     /* Azul eléctrico principal */
+    --fifa-green: #B2FF26;    /* Verde neón brillante */
+    --fifa-purple: #7514F5;   /* Morado vibrante */
+    --fifa-black: #050505;    /* Negro profundo para los bloques */
+    --fifa-white: #FFFFFF;    /* Blanco puro para el texto */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--fifa-blue);
+    color: var(--fifa-white);
+    line-height: 1.6;
+    /* Decoración de fondo inspirada en las formas de la imagen */
+    background-image: 
+        radial-gradient(circle at 100% 0%, var(--fifa-purple) 15%, transparent 15%),
+        radial-gradient(circle at 100% 100%, var(--fifa-green) 12%, transparent 12%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* Menú de Navegación */
+.menu-universal {
+    background: var(--fifa-black);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.btn-nav {
+    text-decoration: none;
+    color: var(--fifa-white);
+    background: transparent;
+    padding: 10px 25px;
+    border-radius: 50px; /* Bordes súper redondeados */
+    font-weight: 900;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: 3px solid transparent;
+}
+
+.btn-nav:hover, .btn-nav.activo {
+    background: var(--fifa-white);
+    color: var(--fifa-black);
+    border: 3px solid var(--fifa-white);
+    transform: scale(1.05);
+}
+
+/* Cabecera Principal */
+.cabecera {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cabecera h1 {
+    font-size: 4rem;
+    color: var(--fifa-white);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -2px; /* Letras más juntas, estilo póster */
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.cabecera p {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--fifa-green);
+    text-transform: uppercase;
+}
+
+/* Contenedor y Tarjetas Principales (Inspiradas en los números de la imagen) */
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+}
+
+.tarjeta {
+    background: var(--fifa-black);
+    padding: 50px;
+    /* Bordes extremadamente redondeados simulando el "0" de la imagen */
+    border-radius: 80px; 
+    margin-bottom: 50px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Toque de color morado en la tarjeta */
+.tarjeta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15px;
+    background: var(--fifa-purple);
+}
+
+h2 {
+    color: var(--fifa-white);
+    font-size: 2.8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+h3 {
+    color: var(--fifa-green);
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 1.15rem;
+    color: #e0e0e0;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+/* Grillas para fases y leyendas */
+.grid-fases {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.fase, .momento, .prediccion-box {
+    background: #111111;
+    padding: 30px;
+    border-radius: 40px;
+    border: 3px solid var(--fifa-blue);
+    transition: transform 0.3s ease;
+}
+
+.fase:hover, .momento:hover {
+    transform: translateY(-10px);
+    border-color: var(--fifa-green);
+}
+
+/* Clases para Imágenes */
+.imagen-mundial {
+    width: 100%;
+    height: auto;
+    border-radius: 25px; /* Más redondeado */
+    margin-top: 20px;
+    border: 4px solid var(--fifa-white);
+    transition: transform 0.4s ease;
+}
+
+.imagen-mundial:hover {
+    transform: scale(1.04);
+}
+
+.centrar-img {
+    display: block;
+    max-width: 400px;
+    margin: 30px auto;
+}
+
+/* Listas personalizadas para campeones */
+.lista-campeones {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.lista-campeones li {
+    background: var(--fifa-white);
+    color: var(--fifa-black);
+    padding: 20px;
+    border-radius: 25px;
+    font-size: 1.3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    /* Base de la lista con el verde neón */
+    border-bottom: 8px solid var(--fifa-green);
+    transition: transform 0.3s ease;
+}
+
+.lista-campeones li:hover {
+    transform: translateY(-5px);
+}/* Estilos para el Simulador */
+.partidos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.partido {
+    background: #111111;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.partido .equipo {
+    flex: 1;
+    font-weight: bold;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.partido .local { text-align: right; margin-right: 10px; }
+.partido .visitante { text-align: left; margin-left: 10px; }
+
+.goles {
+    width: 45px;
+    height: 40px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 900;
+    background: var(--fifa-white);
+    color: var(--fifa-black);
+    border: 2px solid var(--fifa-blue);
+    border-radius: 8px;
+    outline: none;
+}
+
+.goles:focus {
+    border-color: var(--fifa-green);
+    background: #f0f0f0;
+}
+
+.vs { margin: 0 5px; font-weight: bold; color: var(--fifa-green); }
+
+/* Tabla Mundial */
+.tabla-mundial {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla-mundial th, .tabla-mundial td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.tabla-mundial th {
+    background: var(--fifa-blue);
+    color: white;
+    text-transform: uppercase;
+}
+
+.clasificado { background-color: rgba(178, 255, 38, 0.1); }
+.clasificado td:nth-child(2) { color: var(--fifa-green); }
+.eliminado { opacity: 0.7; }
+/* =========================================
+   BOTONES UNIVERSALES (Al final de la página)
+   ========================================= */
+.contenedor-boton-siguiente {
+    text-align: center;
+    margin: 60px 0 40px 0;
+}
+
+.boton-universal {
+    display: inline-block;
+    background: var(--fifa-green);
+    color: var(--fifa-black);
+    padding: 20px 50px;
+    font-size: 1.4rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(178, 255, 38, 0.4); /* Brillo verde neón */
+    transition: all 0.3s ease;
+    border: 4px solid transparent;
+}
+
+.boton-universal:hover {
+    background: var(--fifa-black);
+    color: var(--fifa-green);
+    border-color: var(--fifa-green);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(178, 255, 38, 0.7);
+}
+
+/* Variante para el segundo botón (Simulador) */
+.boton-secundario {
+    background: var(--fifa-purple);
+    color: var(--fifa-white);
+    box-shadow: 0 10px 25px rgba(117, 20, 245, 0.4);
+    margin-top: 20px;
+}
+
+.boton-secundario:hover {
+    color: var(--fifa-purple);
+    border-color: var(--fifa-purple);
+    box-shadow: 0 15px 35px rgba(117, 20, 245, 0.7);
+    .logo-mundial {
+    width: 50px; /* Aquí controlas el tamaño. Si lo quieres más chico pon 100px o 80px */
+    height: auto; /* Esto hace que no se deforme ni se vea estirado */
+    margin-bottom: 10px; /* Esto deja un espacio cómodo entre el logo y el título */
+        
+}
+}

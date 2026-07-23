@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasión Mundialista | Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="menu-universal">
+        <a href="index.html" class="btn-nav activo">Inicio</a>
+        <a href="campeones.html" class="btn-nav">Campeones y Predicciones</a>
+        <a href="historia.html" class="btn-nav">Momentos Históricos</a>
+        <a href="leyendas.html" class="btn-nav">Leyendas del Fútbol</a>
+        <a href="simulador.html" class="btn-nav">simulador</a>
+        <a href="pasion_mundialista_trivia.html" class="btn-nav">Juego</a>
+    
+
+    <header class="cabecera">
+        <h1>El Mayor Espectáculo del Mundo</h1>
+        <p>Vive la emoción de la Copa Mundial de la FIFA</p>
+        
+        <div class="contenedor-logo-principal">
+            <img src="imagenes/logo%20fifa.webp" alt="Logo Oficial de la Copa Mundial FIFA 2026" class="logo-mundial">
+        </div>
+    </header>
+
+    <main class="contenedor">
+        
+        <section class="tarjeta">
+            <h2>¿Qué es el Mundial?</h2>
+            <p>La Copa Mundial de la FIFA es el torneo internacional de fútbol masculino a nivel de selecciones nacionales más importante del mundo. Se celebra cada cuatro años desde 1930 y paraliza al planeta entero, uniendo culturas y pasiones bajo el grito de un solo deporte.</p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Los Tres Anfitriones</h2>
+            <p>Por primera vez en la historia del fútbol, la Copa Mundial es organizada de forma conjunta por tres naciones hermanas. Un torneo histórico que promete romper todos los récords de asistencia y pasión:</p>
+            <div class="grid-anfitriones">
+                <div class="pais-anfitrion">
+                    <h3>Canadá</h3>
+                    <p>Aportando la modernidad de sedes como Vancouver y Toronto.</p>
+                </div>
+                <div class="pais-anfitrion">
+                    <h3>Estados Unidos</h3>
+                    <p>Con estadios de última generación y la gran final en su territorio.</p>
+                </div>
+                <div class="pais-anfitrion">
+                    <h3>México</h3>
+                    <p>La tierra de la tradición futbolística, haciendo historia al albergar su tercer mundial en el legendario Estadio Azteca.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Fases del Torneo</h2>
+            <p class="introduccion-fases">Con el nuevo formato expandido, el torneo se vuelve más competitivo, exigente y emocionante desde el primer minuto.</p>
+            
+            <div class="grid-fases">
+                <div class="fase">
+                    <h3>Fase de Grupos</h3>
+                    <p>Las 48 selecciones se dividen en 12 grupos de 4 equipos cada uno. Se juegan partidos de todos contra todos. Los dos mejores de cada grupo y los ocho mejores terceros avanzan de ronda. ¡Cada gol y cada punto cuenta!</p>
+                    <img src="img/imagen-grupos.jpg" alt="Fase de grupos" class="imagen-mundial">
+                </div>
+                
+                <div class="fase">
+                    <h3>Eliminatorias Directas</h3>
+                    <p>A partir de esta edición, se añade la emocionante ronda de dieciseisavos de final. Son partidos a vida o muerte a lo largo de octavos, cuartos y semifinales. No hay margen de error: el que pierde, empaca las maletas; el que gana, sigue soñando.</p>
+                    <img src="img/imagen-eliminatorias.jpg" alt="Eliminatorias" class="imagen-mundial">
+                </div>
+                
+                <div class="fase">
+                    <h3>La Gran Final</h3>
+                    <p>El partido definitivo que paraliza por completo al planeta. Las dos mejores selecciones se enfrentan en noventa minutos (o prórroga y penales) de pura tensión dramática para definir quién levantará el codiciado trofeo dorado y alcanzará la gloria eterna.</p>
+                    <img src="img/imagen-final.jpg" alt="La Final" class="imagen-mundial">
+                </div>
+            </div>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Identidad y Mascotas del Mundial</h2>
+            <p>Las mascotas reflejan la alegría, la diversidad cultural y el espíritu festivo de los tres países organizadores. Son las encargadas de contagiar la magia del fútbol a los aficionados de todas las edades.</p>
+            
+            <div class="grid-mascotas">
+                <div class="tarjeta-mascota">
+                    <div class="espacio-imagen-mascota">
+                        <img src="imagenes/i.jpg" alt="Mascota del Mundial" class="imagen-mascota">
+                    </div>
+                    <h3>El Espíritu de la Fiesta</h3>
+                    <p>Una representación llena de color y dinamismo que fusiona elementos culturales de Canadá, México y Estados Unidos, llevando un mensaje de unión, inclusión y juego limpio al mundo entero.</p>
+                </div>
+            </div>
+        </section>
+<div id="menu-principal" style="text-align: center; margin: 40px 20px;">
+    <p style="color: white; font-weight: bold; font-size: 1.2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); margin-bottom: 25px;">
+        ¿Quieres ver los grupos o la fase final? Usa los accesos rápidos:
+    </p>
+   
+    <!-- BOTÓN GIGANTE CHALADO PARA LA FASE FINAL -->
+    <button onclick="window.location.href='simulador.html'" class="btn-prediccion-mundial">
+        🏆 ¡Tu Predicción para el Mundial 2026! 🔥
+    </button>
+
+    <style>
+        .btn-prediccion-mundial {
+            display: inline-block;
+            vertical-align: middle;
+            padding: 18px 45px;
+            font-size: 1.35rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: white;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border: none;
+            border-radius: 50px; /* Bordes ovalados súper modernos */
+            
+            /* Paleta exacta de las imágenes con efecto fluido */
+            background: linear-gradient(135deg, #ff6a00, #e3000f, #76ff03, #29b6f6, #4a008f);
+            background-size: 300% 300%;
+            
+            /* Sombras de luces de neón */
+            box-shadow: 0 10px 25px rgba(227, 0, 15, 0.5), 0 0 30px rgba(118, 255, 3, 0.3);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            
+            /* Transición suave al pasar el mouse */
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            
+            /* Animaciones corriendo al tiempo */
+            animation: moverColoresBoton 5s ease infinite, latidoSuaveBoton 2s infinite ease-in-out;
+        }
+
+        /* Efecto al pasar el cursor por encima (Hover) */
+        .btn-prediccion-mundial:hover {
+            transform: scale(1.08) translateY(-4px);
+            box-shadow: 0 15px 35px rgba(41, 182, 246, 0.7), 0 0 40px rgba(255, 106, 0, 0.6);
+            color: #fff;
+        }
+
+        /* Hace que los colores se desplacen horizontalmente dándole vida */
+        @keyframes moverColoresBoton {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Un leve pulso para llamar la atención del ojo */
+        @keyframes latidoSuaveBoton {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</div>
+    </main>
+
+    <script>
+        function irA(id) {
+            // 1. Ocultamos todos los grupos y la fase final
+            const secciones = document.querySelectorAll('.seccion-grupo, .seccion-fase-final');
+            secciones.forEach(s => s.style.display = 'none');
+            
+            // 2. Ocultamos el menú también
+            document.getElementById('menu-principal').style.display = 'none';
+            
+            // 3. Mostramos solo el destino
+            const destino = document.getElementById(id);
+            if(destino) {
+                destino.style.display = 'block';
+            } else {
+                console.warn("La sección con id '" + id + "' no se encuentra en este archivo actual.");
+            }
+        }
+    </script>
+    <script src="script.js" defer></script>
+</body>
+</html>
